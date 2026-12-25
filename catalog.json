@@ -1,0 +1,36 @@
+[
+ {
+  "name": "NosLuKing DEMO",
+  "package": "com.nosluking.demo",
+  "versionCode": 1,
+  "versionName": "1.0-demo",
+  "size": 13927644,
+  "developer": "Nosdeyl Elacum",
+  "description": "Ludo com personagens, habilidades e batalhas nas estrelas. Versão de demonstração.",
+  "url": "https://github.com/nostore-org/nostore/releases/download/ludo-v1/NosLuKing_DEMO.apk",
+  "category": "Jogos",
+  "featured": true,
+  "icon": "https://raw.githubusercontent.com/nostore-org/nostore/main/ludo.png",
+  "screenshots": [
+   "https://raw.githubusercontent.com/nostore-org/nostore/main/cap1.jpg",
+   "https://raw.githubusercontent.com/nostore-org/nostore/main/cap2.jpg",
+   "https://raw.githubusercontent.com/nostore-org/nostore/main/cap3.jpg",
+   "https://raw.githubusercontent.com/nostore-org/nostore/main/cap4.jpg"
+  ],
+  "sha256": "a67f34fe499e64f88a73019af3bc38f75f644b1a05efd0e3851889d619c518d4"
+ },
+ {
+  "name": "NoStore",
+  "package": "com.nostore",
+  "versionCode": 4,
+  "versionName": "3.0",
+  "size": 107120,
+  "category": "Loja",
+  "developer": "Nosdeyl Elacum",
+  "description": "A loja dos meus apps.",
+  "news": "Novo ícone e capturas em tela cheia.",
+  "sha256": "01f45769ab343e6fa692fd9f254cfd22e69bb0579d9719238d621203cbf2d628",
+  "url": "https://github.com/nostore-org/nostore/releases/download/nostore-v4/NoStore.apk",
+  "icon": ""
+ }
+]
